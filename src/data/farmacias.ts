@@ -987,5 +987,130 @@ export const turnosFarmacias = [
   fecha: "2026-11-30",
   farmacia: "FARMA CAS",
 },
+  // DICIEMBRE 2026
+{
+  fecha: "2026-12-01",
+  farmacia: "DEL ESTE",
+},
+{
+  fecha: "2026-12-02",
+  farmacia: "LOS AMIGOS",
+},
+{
+  fecha: "2026-12-03",
+  farmacia: "SOLIDARIA",
+},
+{
+  fecha: "2026-12-04",
+  farmacia: "CENTRO",
+},
+{
+  fecha: "2026-12-05",
+  farmacia: "CORRIENTES",
+},
+{
+  fecha: "2026-12-06",
+  farmacia: "DEL ESTE II",
+},
+{
+  fecha: "2026-12-07",
+  farmacia: "ITATI",
+},
+{
+  fecha: "2026-12-08",
+  farmacia: "FAR MAR",
+},
+{
+  fecha: "2026-12-09",
+  farmacia: "FARMA CAS",
+},
+{
+  fecha: "2026-12-10",
+  farmacia: "DEL ESTE",
+},
+{
+  fecha: "2026-12-11",
+  farmacia: "LOS AMIGOS",
+},
+{
+  fecha: "2026-12-12",
+  farmacia: "SOLIDARIA",
+},
+{
+  fecha: "2026-12-13",
+  farmacia: "CENTRO",
+},
+{
+  fecha: "2026-12-14",
+  farmacia: "CORRIENTES",
+},
+{
+  fecha: "2026-12-15",
+  farmacia: "DEL ESTE II",
+},
+{
+  fecha: "2026-12-16",
+  farmacia: "ITATI",
+},
+{
+  fecha: "2026-12-17",
+  farmacia: "FAR MAR",
+},
+{
+  fecha: "2026-12-18",
+  farmacia: "FARMA CAS",
+},
+{
+  fecha: "2026-12-19",
+  farmacia: "DEL ESTE",
+},
+{
+  fecha: "2026-12-20",
+  farmacia: "LOS AMIGOS",
+},
+{
+  fecha: "2026-12-21",
+  farmacia: "SOLIDARIA",
+},
+{
+  fecha: "2026-12-22",
+  farmacia: "CENTRO",
+},
+{
+  fecha: "2026-12-23",
+  farmacia: "CORRIENTES",
+},
+{
+  fecha: "2026-12-24",
+  farmacia: "DEL ESTE II",
+},
+{
+  fecha: "2026-12-25",
+  farmacia: "ITATI",
+},
+{
+  fecha: "2026-12-26",
+  farmacia: "FAR MAR",
+},
+{
+  fecha: "2026-12-27",
+  farmacia: "FARMA CAS",
+},
+{
+  fecha: "2026-12-28",
+  farmacia: "DEL ESTE",
+},
+{
+  fecha: "2026-12-29",
+  farmacia: "LOS AMIGOS",
+},
+{
+  fecha: "2026-12-30",
+  farmacia: "SOLIDARIA",
+},
+{
+  fecha: "2026-12-31",
+  farmacia: "CENTRO",
+},
 
 ];
