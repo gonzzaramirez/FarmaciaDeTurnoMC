@@ -1082,7 +1082,7 @@ export const turnosFarmacias = [
 },
 {
   fecha: "2026-12-24",
-  farmacia: "DEL ESTE ",
+  farmacia: "DEL ESTE",
 },
 {
   fecha: "2026-12-25",
